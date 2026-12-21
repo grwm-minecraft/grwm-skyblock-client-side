@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T19:30:17.541Z",
-  "totalFiles": 1979,
+  "generatedAt": "2026-12-21T19:57:59.078Z",
+  "totalFiles": 1985,
   "files": [
     {
       "path": "config/allthetweaks-common.toml",
@@ -269,8 +269,8 @@
     {
       "path": "config/fancymenu/assets/island.png",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/fancymenu/assets/island.png",
-      "sha256": "01a5edc79fd4da067a7a4b3c0ebe57b8411c4fb202f89e831e9101dfae131939",
-      "size": 4600
+      "sha256": "2966578b5f289a5020a1390af2ca54990a9d4a1cf1f1079c0c8193d5a62cea51",
+      "size": 484274
     },
     {
       "path": "config/fancymenu/assets/language_color.png",
@@ -329,8 +329,8 @@
     {
       "path": "config/fancymenu/assets/sky_bg.png",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/fancymenu/assets/sky_bg.png",
-      "sha256": "712b4069fb2ad6ab8e87106551d5562961c76481c39239101e8110fb0c3169df",
-      "size": 59465
+      "sha256": "f0fb7cee40d7ebffc2c82e9d3c5cb526bac181661484b932475252156d4d9857",
+      "size": 503361
     },
     {
       "path": "config/fancymenu/assets/star_loading.png",
@@ -359,8 +359,8 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "f7ce232af3eab139c62c857fbf81d5920e5e9efa12873cacf4b72d7ef7a90dde",
-      "size": 15407
+      "sha256": "e45947615c2f43e41a942b6514c475a967f95d7fd7c1a489ce0bf45f741c769e",
+      "size": 13525
     },
     {
       "path": "config/fancymenu/customization/universal_layout.txt",
@@ -8179,6 +8179,42 @@
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/kubejs/assets/growthacceleratortiers/lang/pt_br.json",
       "sha256": "f55eb87d913fbaec7303b8faadd1eee51688ff2cc0e26090ad2a754ddd24eece",
       "size": 3847
+    },
+    {
+      "path": "kubejs/assets/grwm/font/icons.json",
+      "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/kubejs/assets/grwm/font/icons.json",
+      "sha256": "0b45ddfafb1e2e101b74e19da4ef3e347bfdcb57c5f086a5d420dbe776913556",
+      "size": 730
+    },
+    {
+      "path": "kubejs/assets/grwm/textures/font/base.png",
+      "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/kubejs/assets/grwm/textures/font/base.png",
+      "sha256": "b1017476d810934beb420fe04d9f1bde7eae6658850ee86c01a787fecbafd119",
+      "size": 7314
+    },
+    {
+      "path": "kubejs/assets/grwm/textures/font/grwm-tab-title.png",
+      "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/kubejs/assets/grwm/textures/font/grwm-tab-title.png",
+      "sha256": "666a8946163a7946a79132c22494712365e4411a2d2cedb46eb59df2caa36710",
+      "size": 444430
+    },
+    {
+      "path": "kubejs/assets/grwm/textures/font/plus.png",
+      "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/kubejs/assets/grwm/textures/font/plus.png",
+      "sha256": "b2e8c91b7a0455e377a5419dc8828d1f543d7a31d56a2700f74941a2c91fa840",
+      "size": 8453
+    },
+    {
+      "path": "kubejs/assets/grwm/textures/font/staff.png",
+      "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/kubejs/assets/grwm/textures/font/staff.png",
+      "sha256": "38f03f971f09882c0a0001ab1dc7f68b6cebbc0ba378af31f231f7a5c189da62",
+      "size": 7108
+    },
+    {
+      "path": "kubejs/assets/grwm/textures/font/ultimate.png",
+      "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/kubejs/assets/grwm/textures/font/ultimate.png",
+      "sha256": "ff4e3e094193d57408cb36e132743cfbc64dda7a9bbe197c664039636b6de0f0",
+      "size": 6903
     },
     {
       "path": "kubejs/assets/guideme/lang/pt_br.json",

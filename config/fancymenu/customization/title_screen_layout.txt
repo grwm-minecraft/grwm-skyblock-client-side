@@ -240,60 +240,9 @@ element {
 }
 
 vanilla_button {
-  button_element_executable_block_identifier = 55667788-99aa-bbcc-ddee-ff0011223344-1756737442831
-  [executable_block:55667788-99aa-bbcc-ddee-ff0011223344-1756737442831][type:generic] = [executables:]
-  restartbackgroundanimations = true
-  nine_slice_custom_background = false
-  nine_slice_border_x = 5
-  nine_slice_border_y = 5
-  navigatable = true
-  widget_active_state_requirement_container_identifier = 66778899-aabb-ccdd-eeff-001122334455-1756737442831
-  [loading_requirement_container_meta:66778899-aabb-ccdd-eeff-001122334455-1756737442831] = [groups:][instances:]
-  is_template = false
-  template_apply_width = false
-  template_apply_height = false
-  template_apply_posx = false
-  template_apply_posy = false
-  template_apply_opacity = false
-  template_apply_visibility = false
-  template_apply_label = false
-  template_share_with = buttons
-  nine_slice_slider_handle = false
-  nine_slice_slider_handle_border_x = 5
-  nine_slice_slider_handle_border_y = 5
   element_type = vanilla_button
   instance_identifier = forge_titlescreen_mods_button
-  appearance_delay = no_delay
-  appearance_delay_seconds = 1.0
-  fade_in_v2 = no_fading
-  fade_in_speed = 1.0
-  fade_out = no_fading
-  fade_out_speed = 1.0
-  base_opacity = 1.0
-  auto_sizing = false
-  auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1018
-  sticky_anchor = false
-  anchor_point = mid-centered
-  x = -275
-  y = 20
-  width = 200
-  height = 20
-  stretch_x = false
-  stretch_y = false
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = 778899aa-bbcc-ddee-ff00-112233445566-1756737442831
-  [loading_requirement_container_meta:778899aa-bbcc-ddee-ff00-112233445566-1756737442831] = [groups:][instances:]
-  enable_parallax = false
-  parallax_intensity_v2 = 0.5
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  in_editor_color = #FFC800FF
-  layer_hidden_in_editor = false
-  is_hidden = false
-  automated_button_clicks = 0
+  is_hidden = true
 }
 
 vanilla_button {
@@ -333,7 +282,7 @@ vanilla_button {
   sticky_anchor = false
   anchor_point = mid-centered
   x = -275
-  y = 45
+  y = 20
   width = 200
   height = 20
   stretch_x = false
@@ -390,7 +339,7 @@ vanilla_button {
   sticky_anchor = false
   anchor_point = mid-centered
   x = -275
-  y = 70
+  y = 45
   width = 200
   height = 20
   stretch_x = false

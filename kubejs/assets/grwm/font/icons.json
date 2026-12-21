@@ -1,0 +1,39 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "grwm:font/grwm-tab-title.png",
+      "ascent": 28,
+      "height": 34,
+      "chars": ["\uE001"]
+    },
+    {
+      "type": "bitmap",
+      "file": "grwm:font/base.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE002"]
+    },
+    {
+      "type": "bitmap",
+      "file": "grwm:font/plus.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE003"]
+    },
+    {
+      "type": "bitmap",
+      "file": "grwm:font/ultimate.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE004"]
+    },
+    {
+      "type": "bitmap",
+      "file": "grwm:font/staff.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE005"]
+    }
+  ]
+}
