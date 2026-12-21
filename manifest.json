@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:37:21.776Z",
+  "generatedAt": "2026-12-21T20:46:16.242Z",
   "totalFiles": 1986,
   "files": [
     {
@@ -8189,32 +8189,32 @@
     {
       "path": "kubejs/assets/grwm/textures/font/base.png",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/kubejs/assets/grwm/textures/font/base.png",
-      "sha256": "b1017476d810934beb420fe04d9f1bde7eae6658850ee86c01a787fecbafd119",
-      "size": 7314
+      "sha256": "3070cda4cb829dd36b83e49cce1b890da084a565bafe7aacb6ae7eece25da44a",
+      "size": 373
     },
     {
       "path": "kubejs/assets/grwm/textures/font/grwm-tab-title.png",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/kubejs/assets/grwm/textures/font/grwm-tab-title.png",
-      "sha256": "666a8946163a7946a79132c22494712365e4411a2d2cedb46eb59df2caa36710",
-      "size": 444430
+      "sha256": "09eedf1dacfffd0ccd4ff41a00aa68f5f7ae241653d3fc27b74e8205d8d075cf",
+      "size": 32154
     },
     {
       "path": "kubejs/assets/grwm/textures/font/plus.png",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/kubejs/assets/grwm/textures/font/plus.png",
-      "sha256": "b2e8c91b7a0455e377a5419dc8828d1f543d7a31d56a2700f74941a2c91fa840",
-      "size": 8453
+      "sha256": "9a7d513bd4d93a10ffa6a602e4f94a02632a6a1eec08ec9dcf757ba8644911d0",
+      "size": 510
     },
     {
       "path": "kubejs/assets/grwm/textures/font/staff.png",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/kubejs/assets/grwm/textures/font/staff.png",
-      "sha256": "38f03f971f09882c0a0001ab1dc7f68b6cebbc0ba378af31f231f7a5c189da62",
-      "size": 7108
+      "sha256": "a08aac51f4a901352ad3ee5fbe92418e75df949717e351bf81ffe460395e3fde",
+      "size": 435
     },
     {
       "path": "kubejs/assets/grwm/textures/font/ultimate.png",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/kubejs/assets/grwm/textures/font/ultimate.png",
-      "sha256": "ff4e3e094193d57408cb36e132743cfbc64dda7a9bbe197c664039636b6de0f0",
-      "size": 6903
+      "sha256": "d18674464c6fbd82a2ff8fb7d6fed294484eb23d7711a169516a1a7cad4cda2e",
+      "size": 461
     },
     {
       "path": "kubejs/assets/guideme/lang/pt_br.json",
@@ -10811,8 +10811,8 @@
     {
       "path": "mods/grwm-2.0.0-neoforge.jar",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/mods/grwm-2.0.0-neoforge.jar",
-      "sha256": "fe13b5d387367c2660b5cdc5fd1d5033dc47698ea12ba1b0824765b12c5841b6",
-      "size": 528531
+      "sha256": "218b1e1a7daecfc33d26d7cb837d1a4b44120d81ecfbef94e38f041643f89bcc",
+      "size": 96457
     },
     {
       "path": "mods/guideme-21.1.22.jar",
