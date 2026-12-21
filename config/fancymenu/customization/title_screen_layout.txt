@@ -13,9 +13,9 @@ layout-meta {
 }
 
 menu_background {
-  image_path = [source:local]/config/fancymenu/assets/dirt.png
+  image_path = [source:local]/config/fancymenu/assets/sky_bg.png
   slide = false
-  repeat_texture = true
+  repeat_texture = false
   parallax = false
   parallax_intensity = 0.02
   invert_parallax = false
@@ -44,30 +44,13 @@ layout_action_executable_blocks {
 }
 
 element {
-  interactable = false
-  source = GRWM
-  source_mode = direct
-  shadow = true
-  scale = 4.0
-  base_color = #FFFFFFFF
-  text_border = 2
-  line_spacing = 2
-  enable_scrolling = false
-  auto_line_wrapping = false
-  remove_html_breaks = true
-  code_block_single_color = #737373FF
-  code_block_multi_color = #565656FF
-  headline_line_color = #A9A9A9FF
-  separation_line_color = #A9A9A9FF
-  hyperlink_color = #0771FCFF
-  quote_color = #818181FF
-  quote_indent = 8.0
-  quote_italic = false
-  bullet_list_dot_color = #A9A9A9FF
-  bullet_list_indent = 8.0
-  bullet_list_spacing = 3.0
-  parse_markdown = false
-  element_type = text_v2
+  source = [source:local]/config/fancymenu/assets/grwm-title.png
+  repeat_texture = false
+  nine_slice_texture = false
+  nine_slice_texture_border_x = 5
+  nine_slice_texture_border_y = 5
+  image_tint = #FFFFFFFF
+  element_type = image
   instance_identifier = 11223344-5566-7788-99aa-bbccddeeff00-1756737928676
   appearance_delay = no_delay
   appearance_delay_seconds = 1.0
@@ -81,10 +64,10 @@ element {
   auto_sizing_base_screen_height = 1018
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -62
-  y = -72
-  width = 124
-  height = 40
+  x = -280
+  y = -110
+  width = 210
+  height = 85
   stretch_x = false
   stretch_y = false
   stay_on_screen = true
@@ -101,8 +84,48 @@ element {
 }
 
 element {
+  source = [source:local]/config/fancymenu/assets/island.png
+  repeat_texture = false
+  nine_slice_texture = false
+  nine_slice_texture_border_x = 5
+  nine_slice_texture_border_y = 5
+  image_tint = #FFFFFFFF
+  element_type = image
+  instance_identifier = 77889900-1122-3344-5566-778899aabbcc-1756737928676
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1018
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = 15
+  y = -115
+  width = 260
+  height = 248
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 88990011-2233-4455-6677-8899aabbccdd-1756737928676
+  [loading_requirement_container_meta:88990011-2233-4455-6677-8899aabbccdd-1756737928676] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity_v2 = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+}
+
+element {
   button_element_executable_block_identifier = 7a11b22c-3344-4555-9666-778899aabbcc-1756737928676
-  [executable_action_instance:8b22c33d-4455-4666-9777-8899aabbccdd-1756738139214][action_type:joinserver] = localhost:25565
+  [executable_action_instance:8b22c33d-4455-4666-9777-8899aabbccdd-1756738139214][action_type:joinserver] = 72.56.22.5:25565
   [executable_block:7a11b22c-3344-4555-9666-778899aabbcc-1756737928676][type:generic] = [executables:8b22c33d-4455-4666-9777-8899aabbccdd-1756738139214;]
   restartbackgroundanimations = true
   nine_slice_custom_background = false
@@ -138,8 +161,8 @@ element {
   auto_sizing_base_screen_height = 1018
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -100
-  y = -15
+  x = -275
+  y = -5
   width = 200
   height = 20
   stretch_x = false
@@ -147,6 +170,7 @@ element {
   stay_on_screen = true
   element_loading_requirement_container_identifier = 5e00a11b-2233-4444-8555-66778899aabb-1756737928676
   [loading_requirement_container_meta:5e00a11b-2233-4444-8555-66778899aabb-1756737928676] = [groups:][instances:]
+  [loading_requirement:fancymenu_loading_requirement_is_language][requirement_mode:if][req_id:5e00a11b-1111-2222-3333-444455556666-1756737928676] = ru_ru
   enable_parallax = false
   parallax_intensity_v2 = 0.5
   invert_parallax = false
@@ -155,6 +179,121 @@ element {
   load_once_per_session = false
   in_editor_color = #FFC800FF
   layer_hidden_in_editor = false
+}
+
+element {
+  button_element_executable_block_identifier = 7a11b22c-3344-4555-9666-778899aabbcd-1756737928676
+  [executable_action_instance:8b22c33d-4455-4666-9777-8899aabbccde-1756738139214][action_type:joinserver] = 72.56.22.5:25565
+  [executable_block:7a11b22c-3344-4555-9666-778899aabbcd-1756737928676][type:generic] = [executables:8b22c33d-4455-4666-9777-8899aabbccde-1756738139214;]
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  label = Play
+  navigatable = true
+  widget_active_state_requirement_container_identifier = 9c33d44e-5566-4777-9888-99aabbccddef-1756737928676
+  [loading_requirement_container_meta:9c33d44e-5566-4777-9888-99aabbccddef-1756737928676] = [groups:][instances:]
+  is_template = false
+  template_apply_width = false
+  template_apply_height = false
+  template_apply_posx = false
+  template_apply_posy = false
+  template_apply_opacity = false
+  template_apply_visibility = false
+  template_apply_label = false
+  template_share_with = buttons
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+  element_type = custom_button
+  instance_identifier = 6f00a11b-2233-4444-8555-66778899aabc-1756737928676
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1018
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = -275
+  y = -5
+  width = 200
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 5e00a11b-2233-4444-8555-66778899aabc-1756737928676
+  [loading_requirement_container_meta:5e00a11b-2233-4444-8555-66778899aabc-1756737928676] = [groups:][instances:]
+  [loading_requirement:fancymenu_loading_requirement_is_language][requirement_mode:if_not][req_id:5e00a11b-1111-2222-3333-444455556667-1756737928676] = ru_ru
+  enable_parallax = false
+  parallax_intensity_v2 = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 55667788-99aa-bbcc-ddee-ff0011223344-1756737442831
+  [executable_block:55667788-99aa-bbcc-ddee-ff0011223344-1756737442831][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  widget_active_state_requirement_container_identifier = 66778899-aabb-ccdd-eeff-001122334455-1756737442831
+  [loading_requirement_container_meta:66778899-aabb-ccdd-eeff-001122334455-1756737442831] = [groups:][instances:]
+  is_template = false
+  template_apply_width = false
+  template_apply_height = false
+  template_apply_posx = false
+  template_apply_posy = false
+  template_apply_opacity = false
+  template_apply_visibility = false
+  template_apply_label = false
+  template_share_with = buttons
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+  element_type = vanilla_button
+  instance_identifier = forge_titlescreen_mods_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1018
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = -275
+  y = 20
+  width = 200
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 778899aa-bbcc-ddee-ff00-112233445566-1756737442831
+  [loading_requirement_container_meta:778899aa-bbcc-ddee-ff00-112233445566-1756737442831] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity_v2 = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+  is_hidden = false
+  automated_button_clicks = 0
 }
 
 vanilla_button {
@@ -193,8 +332,8 @@ vanilla_button {
   auto_sizing_base_screen_height = 1018
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -100
-  y = 10
+  x = -275
+  y = 45
   width = 200
   height = 20
   stretch_x = false
@@ -250,8 +389,8 @@ vanilla_button {
   auto_sizing_base_screen_height = 1018
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -100
-  y = 35
+  x = -275
+  y = 70
   width = 200
   height = 20
   stretch_x = false
@@ -280,12 +419,6 @@ vanilla_button {
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_multiplayer_button
-  is_hidden = true
-}
-
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = forge_titlescreen_mods_button
   is_hidden = true
 }
 
