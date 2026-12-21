@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T20:11:33.153Z",
-  "totalFiles": 1985,
+  "generatedAt": "2026-12-21T20:27:20.633Z",
+  "totalFiles": 1986,
   "files": [
     {
       "path": "config/allthetweaks-common.toml",
@@ -77,8 +77,8 @@
     {
       "path": "config/defaultoptions/options.txt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/defaultoptions/options.txt",
-      "sha256": "807c79173c7629ee106695483acfb0ee4c5fde57e112602b9e5342a2d52f87b8",
-      "size": 2923
+      "sha256": "205be6826e428ac5395dbb6ed90f941b958a2dfc991bcbe2fdaafb5b2edc0553",
+      "size": 2943
     },
     {
       "path": "config/excessive_utilities-server.toml",
@@ -773,8 +773,8 @@
     {
       "path": "config/ftbquests/quests/data.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/data.snbt",
-      "sha256": "99cea03e2cc5db5e7a70884b4baa167ae864f421f02df5da03257772e47fdf32",
-      "size": 815
+      "sha256": "6bf607a4d8e3ead2d199119c1698303d2a3a4f5000afbfb004fdf77f58acfb30",
+      "size": 820
     },
     {
       "path": "config/ftbquests/quests/lang/en_us/chapter.snbt",
@@ -11881,6 +11881,12 @@
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/resourcepacks/Forcecraft%20-%20ReDarted.zip",
       "sha256": "a1fc4b3512970ba83b31be5e25888f5bf477a41d4453229a2616261b5184eadb",
       "size": 525968
+    },
+    {
+      "path": "resourcepacks/GRWM-Tab.zip",
+      "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/resourcepacks/GRWM-Tab.zip",
+      "sha256": "9cb11df6f80795d5083b4511aacd59049b20aa821d75d9bdd5c615102015c299",
+      "size": 481755
     },
     {
       "path": "resourcepacks/Neo Vitae - Bloodborn.zip",

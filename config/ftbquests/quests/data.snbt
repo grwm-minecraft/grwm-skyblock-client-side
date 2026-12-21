@@ -13,7 +13,7 @@
 		id: "minecraft:oak_sapling"
 	}]
 	emergency_items_cooldown: 60
-	fallback_locale: ""
+	fallback_locale: "en_us"
 	grid_scale: 0.5d
 	hide_excluded_quests: false
 	lock_message: ""
