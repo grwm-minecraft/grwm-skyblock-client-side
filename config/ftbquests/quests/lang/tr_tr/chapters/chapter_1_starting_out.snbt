@@ -109,7 +109,7 @@
 	quest.79D6F21C1E1D1749.quest_desc: ["Başarısız tüm &b&lSkyblock&r dünyalarının travması... &5Obsidiyen&r. \\n\\nPek çok &b&lSkyblock&r oyuncusunun öğrendiği gibi &9Su &fbir &cLav Kaynağı&r bloğuna değdiğinde &5Obsidiyen&r oluşur. \\n\\n&6&lBarrel&r kullanarak bunu daha sakin bir şekilde yapabiliriz!"]
 	quest.79D6F21C1E1D1749.title: "&5Obsidiyen"
 	quest.7ADFD864139BF2F2.quest_desc: ["&b&lGökyüzüne&r hoş geldiniz! \\n\\nBir şeylerin eksik olduğunu fark etmiş olabilirsiniz... aslında neredeyse her şeyin! \\n\\nFazla zemin sorunu yaşıyorsanız (yani &bSkyblock&r yerine normal bir &2Dünya&r oluştuysa), yanıt için &9Discord&r sunucusundaki sık sorulan sorulara bakın. \\n\\n\"/skyblock gui\" komutunu kullanın. Bu, bir ada kurmak için takım oluşturmanızı sağlar! Başlamak için ada türünü ve adını seçin. Diğer ayarlar çok oyunculu oyun içindir."]
-	quest.7ADFD864139BF2F2.quest_subtitle: "All The Mods 10: To the Sky'a hoş geldiniz! Artık çift haneli."
+	quest.7ADFD864139BF2F2.quest_subtitle: "GRWM: To The Sky'a hoş geldiniz! Artık çift haneli."
 	quest.7ADFD864139BF2F2.title: "Başlangıç"
 	quest.7B08D4FC6F1B0005.quest_desc: ["Bir &6&lBarrel&r içine biraz &9Su&r koyun, ardından &7Kil&r elde etmek için içine bir Dust bloğu atın! \\n\\n&7Kili&r almak için &6&lBarrel&r üzerine sağ tıklamalısınız. \\n\\n&cAteş Tuğlaları&r ve &3Porcelain Clay&r gibi birkaç şey için &7Kile&r ihtiyacımız olacak."]
 	quest.7B08D4FC6F1B0005.title: "&7Kil"
@@ -123,7 +123,7 @@
 	quest.162AB6F9257EB71E.quest_desc: [
 		"İlk enerjinizi üretmek için pek çok yöntem var."
 		""
-		"&bExcessive Utilities&r modundan bir &4Magmatic Generator&r edinin, güçlü bir lav üretimi kurun ve işe koyulun! ATM10:TTS'te otomasyona başlamak istiyorsak enerji üretimini biraz daha ilerletmeli ve bazı yeni modlara göz atmalıyız!"
+		"&bExcessive Utilities&r modundan bir &4Magmatic Generator&r edinin, güçlü bir lav üretimi kurun ve işe koyulun! GRWM:TTS'te otomasyona başlamak istiyorsak enerji üretimini biraz daha ilerletmeli ve bazı yeni modlara göz atmalıyız!"
 		""
 		"İşte paketteki modlardan bazıları!"
 		""

@@ -77,7 +77,7 @@
 	chapter_group.6700DB960E16A321.title: "Modern Industrialization"
 	chapter_group.68BDE5700A9B0002.title: "Ferramentas e Equipamentos"
 	chapter_group.759EEB9DC52686ED.title: "&f&lMissões Específicas de Mods"
-	file.0000000000000001.title: "&f&lAll The Mods 10: To the Sky!&r"
+	file.0000000000000001.title: "&f&lGRWM: To The Sky&r"
 	quest.0000A88BB40B2149.quest_desc: ["Agora, antes de chegar à Ilha do Caos, recomendo que você se prepare. Ele pode se parecer com o Dragão do Ender, mas este é muito mais difícil. Você vai querer Armas ou Ferramentas Dracônicas que causem muito dano, pois elas facilitarão as coisas. Ele também causará uma tonelada de dano, então uma boa Armadura como a de Unobtainium ou o Meka-Suit é recomendada. Efeitos de Regeneração, Absorção e Resistência também ajudarão você a sobreviver. Não se preocupe, você sempre pode voltar para lutar outro dia se não estiver pronto."]
 	quest.0000A88BB40B2149.title: "É difícil, você precisará se preparar"
 	quest.00075A5F9AC120ED.quest_desc: ["Isto retirará os itens do seu baú de entrada."]
@@ -686,7 +686,7 @@
 	quest.09BA45CBBFB4AE26.quest_desc: ["A próxima etapa deste mod requer que você configure &3Linhas de Montagem&r. O componente principal de uma &3Linha de Montagem&r é o &3Controlador de Montagem&r.\\n\\nÉ aqui que a pressão irá."]
 	quest.09BA45CBBFB4AE26.quest_subtitle: "Sempre Necessário"
 	quest.09BE81548CD81068.quest_desc: [" "]
-	quest.09BF4A7F1C3426D4.quest_desc: ["&6&lGeMinérios&r são nossa principal Automação de Recursos com o &b&lATM10TTS&r. \\n\\nEles funcionam como &5Ametista Florescente&r ou &bCertus&r. Cristais crescerão de qualquer lado deles se houver espaço. \\n\\nA única diferença é que &6&lGeMinérios&r podem ser coletados com Picaretas! Mesmo sem Toque Suave! \\n\\nOs Cristais podem ser minerados do &6GeMinério Florescente&r e então podem ser derretidos para obter nossa Barra. \\n\\nQuaisquer blocos que aceleram a velocidade da &5Ametista&r também acelerarão os &6GeMinérios&r."]
+	quest.09BF4A7F1C3426D4.quest_desc: ["&6&lGeMinérios&r são nossa principal Automação de Recursos com o &b&lGRWMTTS&r. \\n\\nEles funcionam como &5Ametista Florescente&r ou &bCertus&r. Cristais crescerão de qualquer lado deles se houver espaço. \\n\\nA única diferença é que &6&lGeMinérios&r podem ser coletados com Picaretas! Mesmo sem Toque Suave! \\n\\nOs Cristais podem ser minerados do &6GeMinério Florescente&r e então podem ser derretidos para obter nossa Barra. \\n\\nQuaisquer blocos que aceleram a velocidade da &5Ametista&r também acelerarão os &6GeMinérios&r."]
 	quest.09BF4A7F1C3426D4.title: "&6&lGeMinério"
 	quest.09C82CDDA800D8C9.quest_desc: ["O &#111124Wither&r é o segundo Chefe do &2Minecraft&r, sendo este mais eletivo.\\n\\nVocê terá que construir o Wither para invocá-lo. Usando 4 Areias de Almas em forma de T e colocando 3 Crânios de Esqueleto Wither em cima o invocará!\\n\\nEle tem &c300 Corações&r e voará por aí atirando Crânios de Wither em Jogadores ou Mobs.\\n\\nQuando chegar à metade da &cVida&r, ele ganhará um escudo contra Projéteis e precisará ser morto com uma Espada ou Machado.\\n\\nDepois que você o matar, ele dropará: &lEstrela do Nether&r, chance de uma &#111124Alma Wither&r, e uma tonelada de Itens &9Corail&r."]
 	quest.09C82CDDA800D8C9.title: "&fMate o &#111124Wither"
@@ -1265,7 +1265,7 @@
 	]
 	quest.12139F09C0F1361D.quest_desc: ["Aumenta a velocidade de crescimento, entra em conflito com o fertilizante verde."]
 	quest.12139F09C0F1361D.quest_subtitle: "Cogumelos produtivos"
-	quest.12274935C3D20C74.quest_desc: ["Como a totalidade das Dicas de Construção em &6&lATM10&r, não posso te ensinar a projetar seu &5Trem&r... mas posso dar Dicas! \\n\\nHá toneladas de diferentes Blocos de Construção que você pode usar, muitas das Estruturas do &6&lCreate&r parecem limpas e os Concretos podem ajudar a dar uma aparência mais elegante. \\n\\nVocê também pode usar Portas e Alçapões dentro do &5Trem&r, que também podem ser usados quando o &5Trem&r está em movimento. \\n\\nE quanto a deixá-lo bonito? Bem, Escadas, Lajes e Alçapões ajudam a dar Forma a ele, assim como o Volante ou as &dRodas Dentadas&r dão belas bordas arredondadas. \\n\\nVocê pode até colocar uma Fogueira nele para fazer uma Máquina a Vapor!"]
+	quest.12274935C3D20C74.quest_desc: ["Como a totalidade das Dicas de Construção em &6&lGRWM&r, não posso te ensinar a projetar seu &5Trem&r... mas posso dar Dicas! \\n\\nHá toneladas de diferentes Blocos de Construção que você pode usar, muitas das Estruturas do &6&lCreate&r parecem limpas e os Concretos podem ajudar a dar uma aparência mais elegante. \\n\\nVocê também pode usar Portas e Alçapões dentro do &5Trem&r, que também podem ser usados quando o &5Trem&r está em movimento. \\n\\nE quanto a deixá-lo bonito? Bem, Escadas, Lajes e Alçapões ajudam a dar Forma a ele, assim como o Volante ou as &dRodas Dentadas&r dão belas bordas arredondadas. \\n\\nVocê pode até colocar uma Fogueira nele para fazer uma Máquina a Vapor!"]
 	quest.12274935C3D20C74.title: "Decorando seu &5Trem&r"
 	quest.122EDEC12C9A05D2.quest_desc: ["Eu esqueci de mencionar que tudo pode explodir? ...\\n\\nFelizmente, há uma solução fácil! A &3Melhoria de Segurança&r, quando colocada em uma máquina, garante que elas não explodam, coloque-as em todas as máquinas que puder."]
 	quest.122EDEC12C9A05D2.quest_subtitle: "Se ao menos houvesse uma Solução fácil..."
@@ -2405,7 +2405,7 @@
 		""
 		"Se não, não tema! Essas missões estão aqui para guiá-lo no início."
 	]
-	quest.22C568A17B5D1B46.quest_subtitle: "Bem-vindo ao All The Mods 10: To the Sky! Agora em dois dígitos."
+	quest.22C568A17B5D1B46.quest_subtitle: "Bem-vindo ao GRWM: To The Sky Agora em dois dígitos."
 	quest.22C568A17B5D1B46.title: "Começando"
 	quest.22CF5AD56C1BB8D5.quest_subtitle: "Alimente uma Abelha Diamante com um Bloco Escuro"
 	quest.22CF5AD56C1BB8D5.title: "&fAbelha de Gema Escura"
@@ -3665,7 +3665,7 @@
 	quest.36836AD948F96B9F.title: "&eCanos de Item"
 	quest.3685B52446DEC809.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_gold.png width:100 height:150 align:center}"]
 	quest.3685B52446DEC809.title: "&eOuro&r"
-	quest.3697AAF8F281B247.quest_desc: ["Este é complicado! Então ouça com atenção! \\n1º é construir o &bMotor a Vapor&r de fato. Os &bTanques de Fluido&r julgarão quanta &9Água&r pode ser contida nele e decidirão o Nível em que o &bMotor a Vapor&r estará. \\n\\nEntão, simplesmente conecte o &bMotor a Vapor&r ao lado dos &bTanques de Fluido&r e ele se tornará uma &bCaldeira a Vapor&r. Depois, coloque um &8Eixo&r no &bMotor a Vapor&r para obter nosso Braço Mecânico que nos dará &dEnergia Rotacional&r a partir dele. \\n\\n2º é uma &cFonte de Calor&r. Precisaremos de uma &cFonte de Calor&r sob os &bTanques de Fluido&r para aquecer a &9Água&r. Existem algumas &cFontes de Calor&r: Fogo, Fogueira, Lava, Blocos de Magma, mas os &cQueimadores de Blaze&r são os melhores! \\n\\nQuanto melhor a &cFonte de Calor&r, mais Unidades de Estresse! Então alimente esses &cQueimadores de Blaze&r com alguns &cBolos de Blaze&r e você estará com tudo! \\n\\n3º é &9Água&r. Este é o combustível do nosso &bMotor a Vapor&r, não haveria Vapor sem &9Água&r. \\n\\nComo você &bCanaliza&r a &9Água&r é sua escolha, mas para o &6&lATM10&r eu recomendo uma Pia e &9&lID&r!"]
+	quest.3697AAF8F281B247.quest_desc: ["Este é complicado! Então ouça com atenção! \\n1º é construir o &bMotor a Vapor&r de fato. Os &bTanques de Fluido&r julgarão quanta &9Água&r pode ser contida nele e decidirão o Nível em que o &bMotor a Vapor&r estará. \\n\\nEntão, simplesmente conecte o &bMotor a Vapor&r ao lado dos &bTanques de Fluido&r e ele se tornará uma &bCaldeira a Vapor&r. Depois, coloque um &8Eixo&r no &bMotor a Vapor&r para obter nosso Braço Mecânico que nos dará &dEnergia Rotacional&r a partir dele. \\n\\n2º é uma &cFonte de Calor&r. Precisaremos de uma &cFonte de Calor&r sob os &bTanques de Fluido&r para aquecer a &9Água&r. Existem algumas &cFontes de Calor&r: Fogo, Fogueira, Lava, Blocos de Magma, mas os &cQueimadores de Blaze&r são os melhores! \\n\\nQuanto melhor a &cFonte de Calor&r, mais Unidades de Estresse! Então alimente esses &cQueimadores de Blaze&r com alguns &cBolos de Blaze&r e você estará com tudo! \\n\\n3º é &9Água&r. Este é o combustível do nosso &bMotor a Vapor&r, não haveria Vapor sem &9Água&r. \\n\\nComo você &bCanaliza&r a &9Água&r é sua escolha, mas para o &6&lGRWM&r eu recomendo uma Pia e &9&lID&r!"]
 	quest.3697AAF8F281B247.title: "&bMotor a Vapor"
 	quest.369D3AF332181DA8.quest_desc: ["O Ninho de Pedra pode ser colocado em qualquer bioma do Mundo Superior para atrair uma Abelha Pedreira ou uma Abelha Escavadora."]
 	quest.369D3AF332181DA8.quest_subtitle: "Atrai Abelhas em qualquer Bioma do Mundo Superior"
@@ -4054,8 +4054,8 @@
 	quest.3BB39CC4E8F40B67.quest_subtitle: "1,2... 1,2"
 	quest.3BB3AA6C29285837.quest_desc: ["Bônus:\\n\\n - Absorção II (3:00)\\n - Velocidade II (3:00)"]
 	quest.3BB3AA6C29285837.title: "&2Maçã de Prudentium"
-	quest.3BC0A50886A3222B.quest_desc: ["ATM10 To the Sky é um modpack com uma grande variedade de mods, permitindo que você explore o Minecraft modificado da maneira que preferir! \\n\\nSe você tiver alguma dúvida ou problema, sinta-se à vontade para entrar no discord do ATM!"]
-	quest.3BC0A50886A3222B.title: "&dBem-vindo ao All The Mods 10, Agora no Céu (de novo)"
+	quest.3BC0A50886A3222B.quest_desc: ["GRWM: To The Sky é um modpack com uma grande variedade de mods, permitindo que você explore o Minecraft modificado da maneira que preferir! \\n\\nSe você tiver alguma dúvida ou problema, sinta-se à vontade para entrar no discord do ATM!"]
+	quest.3BC0A50886A3222B.title: "&dBem-vindo ao GRWM: To The Sky, Agora no Céu (de novo)"
 	quest.3BC94B0B922C0708.quest_desc: ["Estes são ingredientes de criação para coisas que fazem importação, seja de itens, fluidos ou energia."]
 	quest.3BD304D851F49EC0.quest_subtitle: "Sabugueiro + Abeto Prateado"
 	quest.3BD8315851A3EE5F.quest_subtitle: "Nível: &a2"
@@ -4089,7 +4089,7 @@
 	quest.3C8D9278B81BB37A.title: "&eAprimoramento de &8Velocidade"
 	quest.3C9539083BCC145C.quest_desc: ["As Abelhas de Menril podem ser usadas para automatizar Pedaços de Menril Cristalizado."]
 	quest.3C9539083BCC145C.quest_subtitle: "Automatizando Menril"
-	quest.3C99017FD32B6DE2.quest_desc: ["&eRevestimentos de Latão&r são feitos da mesma forma que os de &8Andesito&r e &cCobre&r. Basta aplicar o &eItem&r à Madeira Descascada. \\n\\nMas com os &eRevestimentos de Latão&r nos dando algumas das &6Máquinas&r mais poderosas, não será tão fácil de obter quanto o &8Andesito&r ou o &cCobre&r. \\n\\nFelizmente, este é o &6&lATM10&r, então você pode fazer &eLatão&r de muitas maneiras diferentes! \\n\\nMas a maneira do &6&lCreate&r seria jogar uma &cLingote de Cobre&r e uma &7Lingote de Zinco&r em uma &8Bacia&r abaixo de um &6Misturador Mecânico&r, enquanto a &8Bacia&r está aquecida."]
+	quest.3C99017FD32B6DE2.quest_desc: ["&eRevestimentos de Latão&r são feitos da mesma forma que os de &8Andesito&r e &cCobre&r. Basta aplicar o &eItem&r à Madeira Descascada. \\n\\nMas com os &eRevestimentos de Latão&r nos dando algumas das &6Máquinas&r mais poderosas, não será tão fácil de obter quanto o &8Andesito&r ou o &cCobre&r. \\n\\nFelizmente, este é o &6&lGRWM&r, então você pode fazer &eLatão&r de muitas maneiras diferentes! \\n\\nMas a maneira do &6&lCreate&r seria jogar uma &cLingote de Cobre&r e uma &7Lingote de Zinco&r em uma &8Bacia&r abaixo de um &6Misturador Mecânico&r, enquanto a &8Bacia&r está aquecida."]
 	quest.3C99017FD32B6DE2.title: "&eRevestimento de Latão"
 	quest.3C9F5EB59D72AC90.quest_desc: ["Um Bloco de Lingote de Supremium Despertado é necessário para criar a &6Estrela ATM&r."]
 	quest.3CAB80B2BB5C2C37.quest_desc: ["Glifos de Filtro permitem que você defina seus feitiços para tipos específicos de alvos."]
@@ -5804,7 +5804,7 @@
 	quest.55820773BDD5319D.quest_desc: ["&bIndustrial Foregoing&r (IF abreviado) é um mod técnico que adiciona muitas máquinas com vários usos diferentes.\\n\\nPara começar, crie uma &aEstrutura de Máquina da Piedade&r."]
 	quest.55820773BDD5319D.quest_subtitle: "Nível: &a1"
 	quest.55820773BDD5319D.title: "Industrial Foregoing"
-	quest.5585130028BB8298.quest_desc: ["A Arma mais básica que podemos encontrar em &6&lATM10&r, o &d&lRevólver&r! \\n\\nShift + Clique com o Botão Direito para abrir o &d&lRevólver&r, depois mova alguma Munição para os Slots. Depois disso, apenas Clique com o Botão Direito para atirar! \\n\\nVocê pode aplicar 2 Melhorias nele. As Melhorias sendo: Baioneta, Carregador Rápido, Carregador Estendido, Tubos de Elétrons Amplificadores e Mira de Precisão. \\n\\nO &d&lRevólver&r só pode conter 2 Melhorias, mas o Carregador Rápido é tecnicamente diferente."]
+	quest.5585130028BB8298.quest_desc: ["A Arma mais básica que podemos encontrar em &6&lGRWM&r, o &d&lRevólver&r! \\n\\nShift + Clique com o Botão Direito para abrir o &d&lRevólver&r, depois mova alguma Munição para os Slots. Depois disso, apenas Clique com o Botão Direito para atirar! \\n\\nVocê pode aplicar 2 Melhorias nele. As Melhorias sendo: Baioneta, Carregador Rápido, Carregador Estendido, Tubos de Elétrons Amplificadores e Mira de Precisão. \\n\\nO &d&lRevólver&r só pode conter 2 Melhorias, mas o Carregador Rápido é tecnicamente diferente."]
 	quest.5585130028BB8298.quest_subtitle: "Você se sente com sorte, marginal?"
 	quest.5585130028BB8298.title: "&d&lRevólver"
 	quest.55882C10292B6A3D.quest_subtitle: "Alimente uma Abelha Cristalina com um Bloco da Prosperidade"
@@ -5971,7 +5971,7 @@
 	quest.586F6FD38CF85DCA.title: "&4&lBroca de Mineração"
 	quest.58819CE09A648A43.quest_subtitle: "Estes serão usados para fazer a maioria das máquinas"
 	quest.58819CE09A648A43.title: "Componentes Básicos de Construção"
-	quest.5893A5D20E77D98B.quest_desc: ["Os únicos Geradores que podemos encontrar no &b&lATM10TTS&r estão nas &cFortalezas do Nether&r. \\n\\nNós temos o &5&lApotheosis&r, então pegue seu Toque Suave e roube esses Geradores! \\n\\nEntão, você pode editá-los o quanto quiser."]
+	quest.5893A5D20E77D98B.quest_desc: ["Os únicos Geradores que podemos encontrar no &b&lGRWMTTS&r estão nas &cFortalezas do Nether&r. \\n\\nNós temos o &5&lApotheosis&r, então pegue seu Toque Suave e roube esses Geradores! \\n\\nEntão, você pode editá-los o quanto quiser."]
 	quest.5894A9DB9C379E91.quest_subtitle: "Fabricação por Infusão"
 	quest.5894A9DB9C379E91.title: "&fAbelha de Prudentium"
 	quest.5895B7FA5497BD68.quest_desc: ["Versão aprimorada do Machado Wyvern."]
@@ -8151,7 +8151,7 @@
 	]
 	quest.7ADE214373DE135F.quest_subtitle: "Nível: &63"
 	quest.7ADFD864139BF2F2.quest_desc: ["Bem-vindo ao &b&lCéu&r! \\n\\nVocê pode notar a falta de... bem, de praticamente tudo! \\n\\nCaso você tenha o problema de excesso de chão (mundo &2Normal&r, não &bSkyblock&r), confira o FAQ no &9Discord&r para obter sua resposta. \\n\\nUse o comando \"/skyblock gui\" para criar uma Equipe e iniciar uma Ilha! Selecione o tipo, bem como o Nome, para começar. O resto das configurações são para Multiplayer."]
-	quest.7ADFD864139BF2F2.quest_subtitle: "Bem-vindo ao All The Mods 10: To the Sky! Agora em dois dígitos."
+	quest.7ADFD864139BF2F2.quest_subtitle: "Bem-vindo ao GRWM: To The Sky Agora em dois dígitos."
 	quest.7ADFD864139BF2F2.title: "Começando"
 	quest.7AE1459B0B862737.quest_subtitle: "Você apenas o cria"
 	quest.7AE1459B0B862737.title: "&fAbelha do Tempo"

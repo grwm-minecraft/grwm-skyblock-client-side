@@ -29,7 +29,7 @@
 	quest.162AB6F9257EB71E.quest_desc: [
 		"Há várias formas de gerar seus primeiros bocados de energia."
 		""
-		"Pegue um &4Gerador Magmático&r do &bExcessive Utilities&r e uma boa geração de lava, e vá em frente! Se quisermos começar com automação no ATM10:TTS, vamos precisar mergulhar mais fundo em energia e alguns mods novos!"
+		"Pegue um &4Gerador Magmático&r do &bExcessive Utilities&r e uma boa geração de lava, e vá em frente! Se quisermos começar com automação no GRWM:TTS, vamos precisar mergulhar mais fundo em energia e alguns mods novos!"
 		""
 		"Aqui estão alguns dos mods que ele inclui!"
 		""
@@ -122,7 +122,7 @@
 	quest.79D6F21C1E1D1749.quest_desc: ["O trauma de todos os mundos de &b&lSkyblock&r fracassados... a &5Obsidiana&r. \\n\\nComo muitos jogadores de &b&lSkyblock&r aprenderam, quando a &9Água &fentra em contato com um Bloco de &cFonte de Lava&r, ela cria &5Obsidiana&r. \\n\\nPodemos fazer isso de uma maneira mais pacífica usando &6&lBarris&r!"]
 	quest.79D6F21C1E1D1749.title: "&5Obsidiana"
 	quest.7ADFD864139BF2F2.quest_desc: ["Bem-vindo ao &b&lCéu&r! \\n\\nVocê pode notar a falta de... bem, de praticamente tudo! \\n\\nCaso você tenha o problema de excesso de chão (mundo &2Normal&r, não &bSkyblock&r), confira o FAQ no &9Discord&r para obter sua resposta. \\n\\nUse o comando \"/skyblock gui\" para criar uma Equipe e iniciar uma Ilha! Selecione o tipo, bem como o Nome, para começar. O resto das configurações são para Multiplayer."]
-	quest.7ADFD864139BF2F2.quest_subtitle: "Bem-vindo ao All The Mods 10: To the Sky! Agora em dois dígitos."
+	quest.7ADFD864139BF2F2.quest_subtitle: "Bem-vindo ao GRWM: To The Sky Agora em dois dígitos."
 	quest.7ADFD864139BF2F2.title: "Começando"
 	quest.7B08D4FC6F1B0005.quest_desc: ["Coloque um pouco de &9Água&r em um &6&lBarril&r e depois Jogue um Bloco de Pó nele para obter &7Argila&r! \\n\\nVocê precisará Clicar com o Botão Direito no &6&lBarril&r para retirar a &7Argila&r. \\n\\nPrecisaremos de &7Argila&r para algumas coisas, como &cTijolos&r e &3Argila de Porcelana&r."]
 	quest.7B08D4FC6F1B0005.title: "&7Argila"

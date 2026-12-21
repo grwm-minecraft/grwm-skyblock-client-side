@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:05:27.416Z",
+  "generatedAt": "2026-12-21T22:19:06.025Z",
   "totalFiles": 1986,
   "files": [
     {
@@ -755,8 +755,8 @@
     {
       "path": "config/ftbquests/quests/chapters/welcome.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/chapters/welcome.snbt",
-      "sha256": "0a2e62075f61d183c5e26da42d214df41923c22a1a303dc03269efc4369e034e",
-      "size": 1994
+      "sha256": "c13a2e0cd64a90eac8a85fd5473398ae98a3375026396f13ac43046b302a50b5",
+      "size": 1983
     },
     {
       "path": "config/ftbquests/quests/chapters/xycraft.snbt",
@@ -863,14 +863,14 @@
     {
       "path": "config/ftbquests/quests/lang/en_us/chapters/chapter_1_starting_out.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/en_us/chapters/chapter_1_starting_out.snbt",
-      "sha256": "dca26ebaad517d346cce849ae8c28f0b0bec37ab622d773287744a2f20111416",
-      "size": 18322
+      "sha256": "6470ee3d78683f95f0c38dbaf31166ab546bdd803e8257a374d6bbb84045c60b",
+      "size": 18309
     },
     {
       "path": "config/ftbquests/quests/lang/en_us/chapters/chapter_2_the_cool_parts.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/en_us/chapters/chapter_2_the_cool_parts.snbt",
-      "sha256": "bcff90ffc69715e4e85c9248e4c4f4c3b7b1c3ac633c9c3cca93a6ca24b0cb17",
-      "size": 35068
+      "sha256": "f391ceb824e0e5925ffae63b59839d7681c478429672a6e9ea151c4f362d234b",
+      "size": 35066
     },
     {
       "path": "config/ftbquests/quests/lang/en_us/chapters/chapter_3_allthemodium.snbt",
@@ -893,8 +893,8 @@
     {
       "path": "config/ftbquests/quests/lang/en_us/chapters/create.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/en_us/chapters/create.snbt",
-      "sha256": "0a549733147f2564c0a287d4c524a321a431db86adbb84954d629d0f2e6a854f",
-      "size": 62106
+      "sha256": "d4026e95236f7589a3f4f2bd2622000d8980a806539e272b65475d78cbcde562",
+      "size": 62103
     },
     {
       "path": "config/ftbquests/quests/lang/en_us/chapters/draconic_evolution.snbt",
@@ -965,8 +965,8 @@
     {
       "path": "config/ftbquests/quests/lang/en_us/chapters/immersive_engineering.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/en_us/chapters/immersive_engineering.snbt",
-      "sha256": "468454450036fffa8a536e3745e7661260469c0739bf7b8c198adff7289117f6",
-      "size": 76199
+      "sha256": "6da48ecdcc63c6873e01594bd84eacaf37f1967ed971eca2ce991ef940d0cb61",
+      "size": 76198
     },
     {
       "path": "config/ftbquests/quests/lang/en_us/chapters/industrial_foregoing.snbt",
@@ -1109,8 +1109,8 @@
     {
       "path": "config/ftbquests/quests/lang/en_us/chapters/welcome.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/en_us/chapters/welcome.snbt",
-      "sha256": "3809aac0977869e8e21b94cef74a934ab9b92aa31fbd4cb569f6a0f1623cff22",
-      "size": 1448
+      "sha256": "05757cb7214038d4aa9e479b68fcc48a88a180cb9fcc38cd6bf5b25b26a969f3",
+      "size": 1418
     },
     {
       "path": "config/ftbquests/quests/lang/en_us/chapters/xycraft.snbt",
@@ -1127,8 +1127,8 @@
     {
       "path": "config/ftbquests/quests/lang/en_us/file.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/en_us/file.snbt",
-      "sha256": "5d4258179269eff08bda81edab3578610d715cb90a51eb3c41f8c5a4b161098e",
-      "size": 74
+      "sha256": "af7fb8778ce5b123243b424538ac698c51fc760abcea1db57e054e22c8edc43d",
+      "size": 62
     },
     {
       "path": "config/ftbquests/quests/lang/en_us/image.snbt",
@@ -1151,14 +1151,14 @@
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/en_us.snbt",
-      "sha256": "be7d9190b73144dbc8a9dc2a9b1db348b4448e41a32213fc3aa1adfe7fbc51c7",
-      "size": 1037093
+      "sha256": "5f7e3cbd301b99b233cd97ec977e5ac4a69531776463e1fe80440b0880063d38",
+      "size": 1037032
     },
     {
       "path": "config/ftbquests/quests/lang/es_es.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/es_es.snbt",
-      "sha256": "b17c50e3bfc780b0d789024d829f4977f9d1b37fadb7df6e40f40ceae79a77d4",
-      "size": 1007951
+      "sha256": "ea4db2e5f9cb809057120d5723db898ba6c816245fc8e76cfbbe950233a9aadd",
+      "size": 1007891
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br/chapter.snbt",
@@ -1247,14 +1247,14 @@
     {
       "path": "config/ftbquests/quests/lang/pt_br/chapters/chapter_1_starting_out.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/pt_br/chapters/chapter_1_starting_out.snbt",
-      "sha256": "a30ee32c3066f32b84ef0ef5581b8fd8f76327469885e709422301b307efe1cb",
-      "size": 20870
+      "sha256": "52df557cc3a8beacd2e98d76f9440173e843c66c07524516cc7a7afe7538c6fd",
+      "size": 20857
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br/chapters/chapter_2_the_cool_parts.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/pt_br/chapters/chapter_2_the_cool_parts.snbt",
-      "sha256": "a123e4f21ebdaedf7c9f9e39a9c50cef4471861143ac976d5924871f34939786",
-      "size": 38906
+      "sha256": "3f32acc97a2cecd40c47ade11234f6f40a4bbe4a634c589f3d66bdcf2e634f03",
+      "size": 38904
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br/chapters/chapter_3_allthemodium.snbt",
@@ -1277,8 +1277,8 @@
     {
       "path": "config/ftbquests/quests/lang/pt_br/chapters/create.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/pt_br/chapters/create.snbt",
-      "sha256": "69dc38a9a496303eb451e4f6fe3550355f598a2e860fef17525cfa5ad5e8ba57",
-      "size": 69615
+      "sha256": "d4ce7745d07d6eb1dc3df8cb0666e3f4f0e11b4235994776a0044589ec4d702b",
+      "size": 69612
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br/chapters/draconic_evolution.snbt",
@@ -1343,8 +1343,8 @@
     {
       "path": "config/ftbquests/quests/lang/pt_br/chapters/immersive_engineering.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/pt_br/chapters/immersive_engineering.snbt",
-      "sha256": "ab436d67d5e3eee731e08a491c645bd9371dcb12a0551fb75914b6114be12b6b",
-      "size": 83424
+      "sha256": "37748393d226dd61d002704b06bc933cf1eb1e4433c31b0328820e3a8e94f7ba",
+      "size": 83423
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br/chapters/industrial_foregoing.snbt",
@@ -1487,8 +1487,8 @@
     {
       "path": "config/ftbquests/quests/lang/pt_br/chapters/welcome.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/pt_br/chapters/welcome.snbt",
-      "sha256": "09ed406afde670fb0fd5f5e19ab82605c170a6ad812fdc00f5fd800b19e149c9",
-      "size": 1633
+      "sha256": "18ae783ef3212fa3dfee040a94f63eab7a9ba320674b79f01e1d2a518d39d3d9",
+      "size": 1634
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br/chapters/xycraft.snbt",
@@ -1505,8 +1505,8 @@
     {
       "path": "config/ftbquests/quests/lang/pt_br/file.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/pt_br/file.snbt",
-      "sha256": "5d4258179269eff08bda81edab3578610d715cb90a51eb3c41f8c5a4b161098e",
-      "size": 74
+      "sha256": "af7fb8778ce5b123243b424538ac698c51fc760abcea1db57e054e22c8edc43d",
+      "size": 62
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br/image.snbt",
@@ -1529,8 +1529,8 @@
     {
       "path": "config/ftbquests/quests/lang/pt_br.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/pt_br.snbt",
-      "sha256": "e3e1962d9c021f72937c6eb24bcbe15c084bfbb81310cb96c0aa156a1a8456cf",
-      "size": 1176738
+      "sha256": "eebaa9ee376b633d050046d3ab1398e2652bcd232ab3a00d3ff6948b4b2f006f",
+      "size": 1176697
     },
     {
       "path": "config/ftbquests/quests/lang/recovery/en_us_1757546144.snbt",
@@ -1577,8 +1577,8 @@
     {
       "path": "config/ftbquests/quests/lang/ru_ru/chapters/chapter_1_starting_out.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/ru_ru/chapters/chapter_1_starting_out.snbt",
-      "sha256": "a2a569878306533880393e3e1e170800f92141655d069373a9ec9a4e6cb69049",
-      "size": 14126
+      "sha256": "3c7b56c0c6987c514e2e8d29fb56daf533147509d4d6a3e6644cb768d90a81ad",
+      "size": 14114
     },
     {
       "path": "config/ftbquests/quests/lang/ru_ru/chapters/hostile_neural_networks.snbt",
@@ -1613,8 +1613,8 @@
     {
       "path": "config/ftbquests/quests/lang/ru_ru/chapters/welcome.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/ru_ru/chapters/welcome.snbt",
-      "sha256": "cf1db239290896ad4a908ae311c9827d7f0dd5973ce76436bac65c9b6c573e00",
-      "size": 1822
+      "sha256": "1da16a6c4d74196cd7c3d354f73f32c7dc2b740ea926081224500cd8fbd82dbc",
+      "size": 1777
     },
     {
       "path": "config/ftbquests/quests/lang/ru_ru/chapter_group.snbt",
@@ -1625,8 +1625,8 @@
     {
       "path": "config/ftbquests/quests/lang/ru_ru.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/ru_ru.snbt",
-      "sha256": "088b667ef213fe33778e7b05d01cee4610f0a8aede06635706974054a489f128",
-      "size": 1020790
+      "sha256": "6e4234168e8973e67569d3fbbd7e5519304374b7c40b01158189984c3fc264e3",
+      "size": 1020715
     },
     {
       "path": "config/ftbquests/quests/lang/tr_tr/chapter.snbt",
@@ -1715,14 +1715,14 @@
     {
       "path": "config/ftbquests/quests/lang/tr_tr/chapters/chapter_1_starting_out.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/tr_tr/chapters/chapter_1_starting_out.snbt",
-      "sha256": "84a738713541daf7f51df87f301b2605aaf45dd7f74f5da125ddfdafee0a85f8",
-      "size": 21047
+      "sha256": "e15f0fc8909589a31c2053e132ca823713efc79eba2ebbb9521a62d99c2418e8",
+      "size": 21035
     },
     {
       "path": "config/ftbquests/quests/lang/tr_tr/chapters/chapter_2_the_cool_parts.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/tr_tr/chapters/chapter_2_the_cool_parts.snbt",
-      "sha256": "377658308e2876a12ca7b11a49ce0ea466e677fc26734934ccb534e04d70863f",
-      "size": 39582
+      "sha256": "6bfe83ae8886d2084e58ddf5e83f0d95ce84919cc130e25779377e97525b4e7b",
+      "size": 39580
     },
     {
       "path": "config/ftbquests/quests/lang/tr_tr/chapters/chapter_3_allthemodium.snbt",
@@ -1745,8 +1745,8 @@
     {
       "path": "config/ftbquests/quests/lang/tr_tr/chapters/create.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/tr_tr/chapters/create.snbt",
-      "sha256": "1f2ae22a65fc3e75f7a00af51d132fe343f0b86082139c68f329bfc3162ed668",
-      "size": 67418
+      "sha256": "6e50e9a7e39c34d35cd7c4105e5b4269e479905e8cfc278a2d5e052ead694fb0",
+      "size": 67415
     },
     {
       "path": "config/ftbquests/quests/lang/tr_tr/chapters/draconic_evolution.snbt",
@@ -1811,8 +1811,8 @@
     {
       "path": "config/ftbquests/quests/lang/tr_tr/chapters/immersive_engineering.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/tr_tr/chapters/immersive_engineering.snbt",
-      "sha256": "97df4f9c213a7044cd5db097ca828c3708930a7d3a112549ceda64d4dc74227e",
-      "size": 83137
+      "sha256": "a89c898d82541afb722688c22f03603744e26bfc5786ec131c17aba8a56a78ac",
+      "size": 83136
     },
     {
       "path": "config/ftbquests/quests/lang/tr_tr/chapters/industrial_foregoing.snbt",
@@ -1955,8 +1955,8 @@
     {
       "path": "config/ftbquests/quests/lang/tr_tr/chapters/welcome.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/tr_tr/chapters/welcome.snbt",
-      "sha256": "c15aab94b274d6f1ac8f95dc078a5d3cca49c4fa37ffbc4d14ead625e522cdeb",
-      "size": 1664
+      "sha256": "57cb3ff41d46af0ad15979cc819b0383fa171cc0620e45955d8636c5dcf677ea",
+      "size": 1658
     },
     {
       "path": "config/ftbquests/quests/lang/tr_tr/chapters/xycraft.snbt",
@@ -1973,8 +1973,8 @@
     {
       "path": "config/ftbquests/quests/lang/tr_tr/file.snbt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/ftbquests/quests/lang/tr_tr/file.snbt",
-      "sha256": "5d4258179269eff08bda81edab3578610d715cb90a51eb3c41f8c5a4b161098e",
-      "size": 74
+      "sha256": "af7fb8778ce5b123243b424538ac698c51fc760abcea1db57e054e22c8edc43d",
+      "size": 62
     },
     {
       "path": "config/ftbquests/quests/lang/tr_tr/image.snbt",
@@ -6017,8 +6017,8 @@
     {
       "path": "kubejs/assets/atm/textures/questpics/logo.png",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/kubejs/assets/atm/textures/questpics/logo.png",
-      "sha256": "ab32ec98261c0b6d0137907d57175a8b72447547ba3c1d3c58876e15b633ec8f",
-      "size": 145824
+      "sha256": "b36aaff6d509b5c68b9d6f109e8d15c2cc8c5f1e8708c2ef71cd441495321fe1",
+      "size": 183335
     },
     {
       "path": "kubejs/assets/atm/textures/questpics/mek/basic_sps_shape.png",

@@ -70,7 +70,7 @@
 	chapter_group.6700DB960E16A321.title: "Modern Industrialization"
 	chapter_group.68BDE5700A9B0002.title: "Tools and Gear"
 	chapter_group.759EEB9DC52686ED.title: "&f&lMod specific Quests"
-	file.0000000000000001.title: "&f&lAll The Mods 10: To the Sky!&r"
+	file.0000000000000001.title: "&f&lGRWM: To The Sky&r"
 	quest.0000A88BB40B2149.quest_desc: ["Now before you get to the Chaos Island I recommend preparing, he may look like the Ender Dragon but this one is much more difficult. You'll want Draconic Weapons or Tools that do a lot of damage as those will make it easier. He will also do a crap-ton of damage good Armor like Unobtainium or Meka-Suit will be recommended. (Also effects of Regeneration, Absorption, and Resistance will help you survive}. Don't worry you can always come back to fight another day if you aren't ready."]
 	quest.0000A88BB40B2149.title: "It's tough you'll need to prepare"
 	quest.00075A5F9AC120ED.quest_desc: ["This will take the items out of your input chest."]
@@ -613,7 +613,7 @@
 	quest.099C2A9B9CA138F8.title: "&6Perla Forjada por Dioses"
 	quest.09BA45CBBFB4AE26.quest_desc: ["The next stage of this mod requires you to set up &3Assembly Lines&r. The main component of an &3Assembly Line&r is the &3Assembly Controller&r.\\n\\nThis is where the pressure will go."]
 	quest.09BA45CBBFB4AE26.quest_subtitle: "Always Required"
-	quest.09BF4A7F1C3426D4.quest_desc: ["Los &6&lGeMinerales&r son nuestra principal Automatización para Recursos con &b&lATM10TTS&r. \\n\\nFuncionan como la &5Amatista en Crecimiento&r o &bCertus&r. Los Cristales crecerán de cualquier lado de ellos si hay espacio. \\n\\n¡La única diferencia es que los &6&lGeMinerales&r pueden ser recogidos por Picos! ¡Incluso sin Toque de Seda! \\n\\nLos Cristales pueden ser Minados del &6GeMineral en Crecimiento&r y luego pueden ser Fundidos para obtener nuestro Lingote. \\n\\nCualquier Bloque que potencie la velocidad de la &5Amatista&r también acelerará los &6GeMinerales&r."]
+	quest.09BF4A7F1C3426D4.quest_desc: ["Los &6&lGeMinerales&r son nuestra principal Automatización para Recursos con &b&lGRWMTTS&r. \\n\\nFuncionan como la &5Amatista en Crecimiento&r o &bCertus&r. Los Cristales crecerán de cualquier lado de ellos si hay espacio. \\n\\n¡La única diferencia es que los &6&lGeMinerales&r pueden ser recogidos por Picos! ¡Incluso sin Toque de Seda! \\n\\nLos Cristales pueden ser Minados del &6GeMineral en Crecimiento&r y luego pueden ser Fundidos para obtener nuestro Lingote. \\n\\nCualquier Bloque que potencie la velocidad de la &5Amatista&r también acelerará los &6GeMinerales&r."]
 	quest.09BF4A7F1C3426D4.title: "&6&lGeMineral"
 	quest.09C82CDDA800D8C9.quest_desc: ["The Wither is the second Minecraft Boss, this one being more elective. \\n\\nYou'll have to build the Wither to spawn him in. Using 4 Soul Sand in a T shape and placing 3 Wither Skeleton Skulls on top will spawn him in! \\n\\nHe has 300 Hearts and will fly around shooting Wither Skulls at Players or Mobs. \\n\\nWhen taken to half Health he will gain a shield against Projectiles and will need to be killed with a Sword or Axe. \\n\\nOnce you kill him he'll drop: Nether Star, chance at a Withering Soul, and a ton of Corail Items."]
 	quest.09C82CDDA800D8C9.title: "Kill The Wither"
@@ -1117,7 +1117,7 @@
 	]
 	quest.12139F09C0F1361D.quest_desc: ["Increases speed of growth, conflicts with green fertilizer."]
 	quest.12139F09C0F1361D.quest_subtitle: "Productive shrooms"
-	quest.12274935C3D20C74.quest_desc: ["Like the entirety of Building Tips in &6&lATM10&r, I can't teach you how to design your &5Train&r... but I can give Tips! \\n\\nThere is tons of different Building Blocks you can use, lots of the &6&lCreate&r Casings look clean and Concretes can help give a more slick look. \\n\\nYou can also use Doors and Trapdoors within the &5Train&r which can also be used when the &5Train&r is moving. \\n\\nWhat about making it look pretty? Well Stairs, Slabs, and Trapdoors help give Shape to it as well as the Flywheel or &dCogs&r give nice round edges. \\n\\nHeck you can even put a Campfire on it to make a Steam Engine!"]
+	quest.12274935C3D20C74.quest_desc: ["Like the entirety of Building Tips in &6&lGRWM&r, I can't teach you how to design your &5Train&r... but I can give Tips! \\n\\nThere is tons of different Building Blocks you can use, lots of the &6&lCreate&r Casings look clean and Concretes can help give a more slick look. \\n\\nYou can also use Doors and Trapdoors within the &5Train&r which can also be used when the &5Train&r is moving. \\n\\nWhat about making it look pretty? Well Stairs, Slabs, and Trapdoors help give Shape to it as well as the Flywheel or &dCogs&r give nice round edges. \\n\\nHeck you can even put a Campfire on it to make a Steam Engine!"]
 	quest.12274935C3D20C74.title: "Decorating your &5Train&r"
 	quest.122EDEC12C9A05D2.quest_desc: ["Did I forget to mention everything can blow up? ...\\n\\nLuckily there's an easy solution! The &3Security Upgrade&r when placed in a machine makes sure they don't explode, put these into any machines they can go into."]
 	quest.122EDEC12C9A05D2.quest_subtitle: "If only there was an easy Solution..."
@@ -3224,7 +3224,7 @@
 	quest.36836AD948F96B9F.title: "&eItem Pipez"
 	quest.3685B52446DEC809.quest_desc: ["{image:atm:textures/questpics/basicarmor/armor_gold.png width:100 height:150 align:center}"]
 	quest.3685B52446DEC809.title: "&eGold&r"
-	quest.3697AAF8F281B247.quest_desc: ["This one's a doozy! So listen carefully! \\n1st is constructing the actual &bSteam Engine&r. The &bFluid Tanks&r will judge how much &9Water&r can be held within it and decide the Level the &bSteam Engine&r will be at. \\n\\nThen, simply attach the &bSteam Engine&r to the side of the &bFluid Tanks&r and it'll become a &bSteam Boiler&r. After, place a &8Shaft&r on the &bSteam Engine&r to get our Mechanical Arm that will give us &dRotational Power&r from it. \\n\\n2nd is a &cHeat Source&r. We'll need a &cHeat Source&r beneath the &bFluid Tanks&r to heat up the &9Water&r. There's quite a few &cHeat Sources&r: Fire, Campfire, Lava, Magma Blocks but &cBlaze Burners&r are the best! \\n\\nThe better the &cHeat Source&r, the more Stress Units! So feed those &cBlaze Burners&r some &cBlaze Cakes&r and you'll be rocking! \\n\\n3rd is &9Water&r. This is the fuel of our &bSteam Engine&r, there wouldn't be Steam without &9Water&r. \\n\\nHowever you &bPipe&r in &9Water&r is your choice, but for &6&lATM10&r I recommend a Sink and &9&lID&r!"]
+	quest.3697AAF8F281B247.quest_desc: ["This one's a doozy! So listen carefully! \\n1st is constructing the actual &bSteam Engine&r. The &bFluid Tanks&r will judge how much &9Water&r can be held within it and decide the Level the &bSteam Engine&r will be at. \\n\\nThen, simply attach the &bSteam Engine&r to the side of the &bFluid Tanks&r and it'll become a &bSteam Boiler&r. After, place a &8Shaft&r on the &bSteam Engine&r to get our Mechanical Arm that will give us &dRotational Power&r from it. \\n\\n2nd is a &cHeat Source&r. We'll need a &cHeat Source&r beneath the &bFluid Tanks&r to heat up the &9Water&r. There's quite a few &cHeat Sources&r: Fire, Campfire, Lava, Magma Blocks but &cBlaze Burners&r are the best! \\n\\nThe better the &cHeat Source&r, the more Stress Units! So feed those &cBlaze Burners&r some &cBlaze Cakes&r and you'll be rocking! \\n\\n3rd is &9Water&r. This is the fuel of our &bSteam Engine&r, there wouldn't be Steam without &9Water&r. \\n\\nHowever you &bPipe&r in &9Water&r is your choice, but for &6&lGRWM&r I recommend a Sink and &9&lID&r!"]
 	quest.3697AAF8F281B247.title: "&bSteam Engine"
 	quest.369D3AF332181DA8.quest_desc: ["The Stone Nest can be placed in any overworld biome to lure in a Mason Bee or Digger Bee."]
 	quest.369D3AF332181DA8.quest_subtitle: "Lures Bees in any Overworld Biome"
@@ -3551,8 +3551,8 @@
 	quest.3BB39CC4E8F40B67.quest_subtitle: "1,2... 1,2"
 	quest.3BB3AA6C29285837.quest_desc: ["Buffs:\\n\\n - Absorption II (3:00)\\n - Speed II (3:00)"]
 	quest.3BB3AA6C29285837.title: "&2Prudentium Apple"
-	quest.3BC0A50886A3222B.quest_desc: ["ATM10 To the Sky is a kitchensink pack that allows you to explore a variety of different mods in your own way!\\n\\nIf you have any questions or issues, feel free to join the ATM discord!"]
-	quest.3BC0A50886A3222B.title: "&dWelcome to All The Mods 10, Now in the Sky (again)"
+	quest.3BC0A50886A3222B.quest_desc: ["GRWM: To The Sky is a kitchensink pack that allows you to explore a variety of different mods in your own way!\\n\\nIf you have any questions or issues, feel free to join the GRWM!"]
+	quest.3BC0A50886A3222B.title: "&dWelcome to GRWM: To The Sky"
 	quest.3BC94B0B922C0708.quest_desc: ["These are crafting ingredients for stuff that does importing, whether it be items, fluids, or energy."]
 	quest.3BD304D851F49EC0.quest_subtitle: "Elderberry + Silver Fir"
 	quest.3BD8315851A3EE5F.quest_subtitle: "Tier: &a2"
@@ -3586,7 +3586,7 @@
 	quest.3C8D9278B81BB37A.title: "&eSpeed &8Upgrade"
 	quest.3C9539083BCC145C.quest_desc: ["Menril Bees can be used to automate Crystallized Menril Chunks."]
 	quest.3C9539083BCC145C.quest_subtitle: "Automating Menril"
-	quest.3C99017FD32B6DE2.quest_desc: ["&eBrass Casings&r are made the same way as &8Andesite&r and &cCopper Casings&r. Just apply the &eItem&r to Stripped Wood. \\n\\nBut with &eBrass Casings&r giving us some of the most powerful &6Machines&r, it won't be as easy to get as &8Andesite&r or &cCopper&r. \\n\\nThankfully this is &6&lATM10&r so you can make &eBrass&r in many different ways! \\n\\nBut the &6&lCreate&r way would be to throw a &cCopper Ingot&r and &7Zinc Ingot&r into a &8Basin&r below a &6Mechanical Mixer&r, while the &8Basin&r is heated."]
+	quest.3C99017FD32B6DE2.quest_desc: ["&eBrass Casings&r are made the same way as &8Andesite&r and &cCopper Casings&r. Just apply the &eItem&r to Stripped Wood. \\n\\nBut with &eBrass Casings&r giving us some of the most powerful &6Machines&r, it won't be as easy to get as &8Andesite&r or &cCopper&r. \\n\\nThankfully this is &6&lGRWM&r so you can make &eBrass&r in many different ways! \\n\\nBut the &6&lCreate&r way would be to throw a &cCopper Ingot&r and &7Zinc Ingot&r into a &8Basin&r below a &6Mechanical Mixer&r, while the &8Basin&r is heated."]
 	quest.3C99017FD32B6DE2.title: "&eBrass Casing"
 	quest.3C9F5EB59D72AC90.quest_desc: ["An Awakened Supremium Ingot Block is needed to craft the &6ATM Star&r."]
 	quest.3CAB80B2BB5C2C37.quest_desc: ["Filter Glyphs allow you to set your spells to specific types of targets."]
@@ -5113,7 +5113,7 @@
 	quest.55820773BDD5319D.quest_desc: ["&bIndustrial Foregoing&r (IF for short) is a tech mod that adds many machines with various different uses.\\n\\nTo get started, craft a &aPity Machine Frame&r."]
 	quest.55820773BDD5319D.quest_subtitle: "Tier: &a1"
 	quest.55820773BDD5319D.title: "Industrial Foregoing"
-	quest.5585130028BB8298.quest_desc: ["The most basic Gun we can find in &6&lATM10&r, the &d&lRevolver&r! \\n\\nShift Right Click to open the &d&lRevolver&r, then move some Ammo into the Slots. After that, just Right Click to shoot! \\n\\nYou can apply 2 Upgrades to it. The Upgrades being: Bayonet, Speedloader, Extended Magazine, Amplifier Electron Tubes, and Precision Scope. \\n\\nThe &d&lRevolver&r can only hold 2 Upgrades but the Speedloader is technically different."]
+	quest.5585130028BB8298.quest_desc: ["The most basic Gun we can find in &6&lGRWM&r, the &d&lRevolver&r! \\n\\nShift Right Click to open the &d&lRevolver&r, then move some Ammo into the Slots. After that, just Right Click to shoot! \\n\\nYou can apply 2 Upgrades to it. The Upgrades being: Bayonet, Speedloader, Extended Magazine, Amplifier Electron Tubes, and Precision Scope. \\n\\nThe &d&lRevolver&r can only hold 2 Upgrades but the Speedloader is technically different."]
 	quest.5585130028BB8298.quest_subtitle: "Do you feel lucky, Punk?"
 	quest.5585130028BB8298.title: "&d&lRevolver"
 	quest.55882C10292B6A3D.quest_subtitle: "Feed a Crystalline Bee a Prosperity Block"
@@ -5263,7 +5263,7 @@
 	quest.586F6FD38CF85DCA.title: "&4&lMining Drill"
 	quest.58819CE09A648A43.quest_subtitle: "These will be used to make most machines"
 	quest.58819CE09A648A43.title: "Basic Building Components"
-	quest.5893A5D20E77D98B.quest_desc: ["Los únicos Spawners que podemos encontrar en &b&lATM10TTS&r están en &cFortalezas del Nether&r. \\n\\n¡Tenemos &5&lApotheosis&r así que toma tu Toque de Seda y roba esos Spawners! \\n\\nLuego, puedes Editarlo tanto como quieras."]
+	quest.5893A5D20E77D98B.quest_desc: ["Los únicos Spawners que podemos encontrar en &b&lGRWMTTS&r están en &cFortalezas del Nether&r. \\n\\n¡Tenemos &5&lApotheosis&r así que toma tu Toque de Seda y roba esos Spawners! \\n\\nLuego, puedes Editarlo tanto como quieras."]
 	quest.5894A9DB9C379E91.quest_subtitle: "Infusion Crafting"
 	quest.5894A9DB9C379E91.title: "Prudentium Bee"
 	quest.5895B7FA5497BD68.quest_desc: ["Upgraded version of the Wyvern Axe."]
@@ -7251,7 +7251,7 @@
 	quest.7A9AE63998BB41FF.title: "Retraso Mínimo de Generación"
 	quest.7ADE214373DE135F.quest_subtitle: "Tier: &63"
 	quest.7ADFD864139BF2F2.quest_desc: ["¡Bienvenido al &b&lCielo&r! \\n\\nPodrías notar la falta de... bueno, ¡básicamente todo! \\n\\nEn caso de que tengas un problema de demasiado suelo (Mundo normal &2&r, no &bSkyblock&r) entonces consulta las FAQ en el &9Discord&r para obtener tu respuesta. \\n\\nUsa el comando \"/skyblock gui\" esto te permitirá hacer un Equipo para comenzar una Isla! Selecciona el tipo así como el Nombre para empezar. El resto de las configuraciones son para Multijugador."]
-	quest.7ADFD864139BF2F2.quest_subtitle: "¡Bienvenido a All The Mods 10: To the Sky! Ahora en dos dígitos."
+	quest.7ADFD864139BF2F2.quest_subtitle: "¡Bienvenido a GRWM: To The Sky Ahora en dos dígitos."
 	quest.7ADFD864139BF2F2.title: "Empezando"
 	quest.7AE1459B0B862737.quest_subtitle: "You just craft it"
 	quest.7AE1459B0B862737.title: "Time Bee"

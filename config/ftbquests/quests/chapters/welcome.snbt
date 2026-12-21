@@ -9,7 +9,7 @@
 	id: "5B00676D79306EA2"
 	images: [
 		{
-			click_action: "open_uri:https://discord.gg/3paFjuRfz9"
+			click_action: "open_uri:https://grwm.space"
 			height: 1.0d
 			id: "50EF5E957195FBAA"
 			image: "ftbchunks:textures/waypoint_default.png"

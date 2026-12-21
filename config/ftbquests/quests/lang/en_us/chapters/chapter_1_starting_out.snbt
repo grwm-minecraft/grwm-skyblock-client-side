@@ -29,7 +29,7 @@
 	quest.162AB6F9257EB71E.quest_desc: [
 		"There are plenty of ways to generate your first bits of power."
 		""
-		"Grab yourself a &4Magmatic Generator&r from &bExcessive Utilities&r and some hefty lava gen, and get going! If we want to get started with automation in ATM10:TTS, we'll need to dip our toes further into power and some new mods!"
+		"Grab yourself a &4Magmatic Generator&r from &bExcessive Utilities&r and some hefty lava gen, and get going! If we want to get started with automation in GRWM:TTS, we'll need to dip our toes further into power and some new mods!"
 		""
 		"Here are some of the mods it includes!"
 		""
@@ -122,7 +122,7 @@
 	quest.79D6F21C1E1D1749.quest_desc: ["The trauma of all failed &b&lSkyblock&r Worlds... the &5Obsidian&r. \\n\\nAs many &b&lSkyblock&r Players have learned, when &9Water &ftouches a &cLava Source&r Block it will make &5Obsidian&r. \\n\\nWe can do this in a more peaceful way by using &6&lBarrels&r!"]
 	quest.79D6F21C1E1D1749.title: "&5Obsidian"
 	quest.7ADFD864139BF2F2.quest_desc: ["Welcome to the &b&lSky&r! \\n\\nYou might notice the lack of... well pretty much everything! \\n\\nIn case you have a problem of too much ground (normal &2World&r, not &bSkyblock&r) then check out the FAQ in the &9Discord&r to get your answer. \\n\\nUse the command \"/skyblock gui\" this will allow you to make a Team to start an Island! Select the type as well as the Name to get started. The rest of the configs are for Multiplayer."]
-	quest.7ADFD864139BF2F2.quest_subtitle: "Welcome to All The Mods 10: To the Sky! Now in double digits."
+	quest.7ADFD864139BF2F2.quest_subtitle: "Welcome to GRWM: To The Sky Now in double digits."
 	quest.7ADFD864139BF2F2.title: "Starting Out"
 	quest.7B08D4FC6F1B0005.quest_desc: ["Put some &9Water&r into a &6&lBarrel&r then Toss a Dust Block into it to get &7Clay&r! \\n\\nYou'll need to Right Click the &6&lBarrel&r to take out the &7Clay&r. \\n\\nWe will need &7Clay&r for a few things like &cFire Bricks&r and &3Porcelain Clay&r."]
 	quest.7B08D4FC6F1B0005.title: "&7Clay"
