@@ -64,10 +64,10 @@ element {
   auto_sizing_base_screen_height = 1018
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -280
-  y = -110
-  width = 210
-  height = 85
+  x = -245
+  y = -85
+  width = 200
+  height = 81
   stretch_x = false
   stretch_y = false
   stay_on_screen = true
@@ -106,8 +106,8 @@ element {
   anchor_point = mid-centered
   x = 15
   y = -115
-  width = 260
-  height = 248
+  width = 235
+  height = 225
   stretch_x = false
   stretch_y = false
   stay_on_screen = true
@@ -125,7 +125,7 @@ element {
 
 element {
   button_element_executable_block_identifier = 7a11b22c-3344-4555-9666-778899aabbcc-1756737928676
-  [executable_action_instance:8b22c33d-4455-4666-9777-8899aabbccdd-1756738139214][action_type:joinserver] = 72.56.22.5:25565
+  [executable_action_instance:8b22c33d-4455-4666-9777-8899aabbccdd-1756738139214][action_type:joinserver] = localhost:25565
   [executable_block:7a11b22c-3344-4555-9666-778899aabbcc-1756737928676][type:generic] = [executables:8b22c33d-4455-4666-9777-8899aabbccdd-1756738139214;]
   restartbackgroundanimations = true
   nine_slice_custom_background = false
@@ -161,8 +161,8 @@ element {
   auto_sizing_base_screen_height = 1018
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -275
-  y = -5
+  x = -245
+  y = 10
   width = 200
   height = 20
   stretch_x = false
@@ -183,7 +183,7 @@ element {
 
 element {
   button_element_executable_block_identifier = 7a11b22c-3344-4555-9666-778899aabbcd-1756737928676
-  [executable_action_instance:8b22c33d-4455-4666-9777-8899aabbccde-1756738139214][action_type:joinserver] = 72.56.22.5:25565
+  [executable_action_instance:8b22c33d-4455-4666-9777-8899aabbccde-1756738139214][action_type:joinserver] = localhost:25565
   [executable_block:7a11b22c-3344-4555-9666-778899aabbcd-1756737928676][type:generic] = [executables:8b22c33d-4455-4666-9777-8899aabbccde-1756738139214;]
   restartbackgroundanimations = true
   nine_slice_custom_background = false
@@ -219,8 +219,8 @@ element {
   auto_sizing_base_screen_height = 1018
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -275
-  y = -5
+  x = -245
+  y = 10
   width = 200
   height = 20
   stretch_x = false
@@ -281,8 +281,8 @@ vanilla_button {
   auto_sizing_base_screen_height = 1018
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -275
-  y = 20
+  x = -245
+  y = 35
   width = 200
   height = 20
   stretch_x = false
@@ -338,8 +338,8 @@ vanilla_button {
   auto_sizing_base_screen_height = 1018
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -275
-  y = 45
+  x = -245
+  y = 60
   width = 200
   height = 20
   stretch_x = false

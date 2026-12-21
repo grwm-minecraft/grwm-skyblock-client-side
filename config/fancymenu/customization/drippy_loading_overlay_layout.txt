@@ -44,7 +44,7 @@ layout_action_executable_blocks {
 }
 
 element {
-  source = [source:local]/config/fancymenu/assets/mojang.png
+  source = [source:local]/config/fancymenu/assets/grwm-title.png
   repeat_texture = false
   nine_slice_texture = false
   nine_slice_texture_border_x = 5
@@ -65,10 +65,10 @@ element {
   auto_sizing_base_screen_height = 1014
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -234
-  y = -58
-  width = 469
-  height = 117
+  x = -140
+  y = -65
+  width = 280
+  height = 113
   stretch_x = false
   stretch_y = false
   stay_on_screen = true

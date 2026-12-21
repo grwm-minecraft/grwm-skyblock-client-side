@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:57:59.078Z",
+  "generatedAt": "2026-12-21T20:11:33.153Z",
   "totalFiles": 1985,
   "files": [
     {
@@ -329,8 +329,8 @@
     {
       "path": "config/fancymenu/assets/sky_bg.png",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/fancymenu/assets/sky_bg.png",
-      "sha256": "f0fb7cee40d7ebffc2c82e9d3c5cb526bac181661484b932475252156d4d9857",
-      "size": 503361
+      "sha256": "00138ed769cfa6875a083aa151392a3bd069308ec2971214ce3d825f522dab41",
+      "size": 128352
     },
     {
       "path": "config/fancymenu/assets/star_loading.png",
@@ -347,8 +347,8 @@
     {
       "path": "config/fancymenu/customization/drippy_loading_overlay_layout.txt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/fancymenu/customization/drippy_loading_overlay_layout.txt",
-      "sha256": "87644c3f40052825c4fe8cea03bd053bceaec89b14fbae216029528dab5ac8a4",
-      "size": 7796
+      "sha256": "653a81f78e62d9962d5ea03a752e0278f7d3855bf4ef0c0efdc3fc5e8d609698",
+      "size": 7800
     },
     {
       "path": "config/fancymenu/customization/join_multiplayer_screen_layout.txt",
@@ -359,8 +359,8 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "e45947615c2f43e41a942b6514c475a967f95d7fd7c1a489ce0bf45f741c769e",
-      "size": 13525
+      "sha256": "97d9002e8146223be6560c9f749eb8b52a592d9a86fbeacf1e039ee96f62e9bb",
+      "size": 13522
     },
     {
       "path": "config/fancymenu/customization/universal_layout.txt",
