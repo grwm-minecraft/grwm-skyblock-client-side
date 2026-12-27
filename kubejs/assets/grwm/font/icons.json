@@ -34,6 +34,13 @@
       "ascent": 8,
       "height": 10,
       "chars": ["\uE005"]
+    },
+    {
+      "type": "bitmap",
+      "file": "grwm:font/grwm.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE006"]
     }
   ]
 }
