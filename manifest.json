@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T00:23:51.512Z",
-  "totalFiles": 1987,
+  "generatedAt": "2026-12-28T00:28:50.004Z",
+  "totalFiles": 1991,
   "files": [
     {
       "path": "config/allthetweaks-common.toml",
@@ -225,6 +225,30 @@
       "size": 562172
     },
     {
+      "path": "config/fancymenu/assets/btn_hover.png",
+      "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/fancymenu/assets/btn_hover.png",
+      "sha256": "9eb045b2dd60d0a03c71e9ae36ecf3465a7a0399b4162f657153ff7a78d65bb3",
+      "size": 139
+    },
+    {
+      "path": "config/fancymenu/assets/btn_normal.png",
+      "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/fancymenu/assets/btn_normal.png",
+      "sha256": "311fe330b5a06cbf04340e51a3802a5d9352683dc61efdf752d2ac1f2e957e48",
+      "size": 138
+    },
+    {
+      "path": "config/fancymenu/assets/btn_primary_hover.png",
+      "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/fancymenu/assets/btn_primary_hover.png",
+      "sha256": "f7b9da3b59df7c5a2d0ea2f7ce260c20fef37a0f550d150075a7f3c08b50a7de",
+      "size": 108
+    },
+    {
+      "path": "config/fancymenu/assets/btn_primary_normal.png",
+      "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/fancymenu/assets/btn_primary_normal.png",
+      "sha256": "b57ed46b2a5864e71dc1369c9cb636b1aaa8b8b358128600ed71748fa07faceb",
+      "size": 111
+    },
+    {
       "path": "config/fancymenu/assets/dirt.png",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/fancymenu/assets/dirt.png",
       "sha256": "1f0f0e619e7dfe683ea45b9254859f14b0ed5f1debdb242ea878828575be5bf0",
@@ -233,8 +257,8 @@
     {
       "path": "config/fancymenu/assets/empty_background.png",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/fancymenu/assets/empty_background.png",
-      "sha256": "f695f170db678c84e1f191e2cd1c8003691102b5bbb4a373419fb843a603f646",
-      "size": 154193
+      "sha256": "a96aa2895f546f2201457546bb43d7a47311296b131ab521ccc7c30f8c8c1856",
+      "size": 183
     },
     {
       "path": "config/fancymenu/assets/exit_color.png",
@@ -347,8 +371,8 @@
     {
       "path": "config/fancymenu/customization/drippy_loading_overlay_layout.txt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/fancymenu/customization/drippy_loading_overlay_layout.txt",
-      "sha256": "653a81f78e62d9962d5ea03a752e0278f7d3855bf4ef0c0efdc3fc5e8d609698",
-      "size": 7800
+      "sha256": "4fd87b368249f40a63d69ef599a449a850be2f62d1e8e23e059f19b0951f2d58",
+      "size": 7727
     },
     {
       "path": "config/fancymenu/customization/join_multiplayer_screen_layout.txt",
@@ -359,8 +383,8 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "f5dd3437af7886939466ff4117a28e6fe021d1fd7b213c17eddad6b409027650",
-      "size": 13536
+      "sha256": "68b8657d81dd10671f1f58a686ed191217fa874e599aae2db377ec81e5ce3b9d",
+      "size": 11559
     },
     {
       "path": "config/fancymenu/customization/universal_layout.txt",
@@ -10817,8 +10841,8 @@
     {
       "path": "mods/grwm-2.0.0-neoforge.jar",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/mods/grwm-2.0.0-neoforge.jar",
-      "sha256": "c3217320cbdbe5f4667a3c26b30a588720b74a7f715e0d3ad96ba5b2d91ef306",
-      "size": 259230
+      "sha256": "b360363d8da701eab724de097001dc36b52425679c64f507f782c1f701168bc6",
+      "size": 259275
     },
     {
       "path": "mods/guideme-21.1.22.jar",

@@ -85,9 +85,8 @@ element {
 }
 
 element {
-  bar_color = #5295FFFF
-  bar_texture = [source:local]/config/fancymenu/assets/star_loading.png
-  background_color = #FFFFFF00
+  bar_color = #E5E5E7FF
+  background_color = #27272AFF
   direction = right
   progress_for_element_anchor = false
   progress_source = {"placeholder":"game_loading_progress"}
@@ -107,10 +106,10 @@ element {
   auto_sizing_base_screen_height = 1014
   sticky_anchor = false
   anchor_point = bottom-centered
-  x = -254
-  y = -68
-  width = 508
-  height = 21
+  x = -160
+  y = -58
+  width = 320
+  height = 5
   stretch_x = false
   stretch_y = false
   stay_on_screen = true
