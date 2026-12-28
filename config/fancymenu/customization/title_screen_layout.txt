@@ -125,7 +125,7 @@ element {
 
 element {
   button_element_executable_block_identifier = 7a11b22c-3344-4555-9666-778899aabbcc-1756737928676
-  [executable_action_instance:8b22c33d-4455-4666-9777-8899aabbccdd-1756738139214][action_type:joinserver] = localhost:25565
+  [executable_action_instance:8b22c33d-4455-4666-9777-8899aabbccdd-1756738139214][action_type:joinserver] = grwm.nazlab.tech:25565
   [executable_block:7a11b22c-3344-4555-9666-778899aabbcc-1756737928676][type:generic] = [executables:8b22c33d-4455-4666-9777-8899aabbccdd-1756738139214;]
   restartbackgroundanimations = true
   nine_slice_custom_background = false
@@ -183,7 +183,7 @@ element {
 
 element {
   button_element_executable_block_identifier = 7a11b22c-3344-4555-9666-778899aabbcd-1756737928676
-  [executable_action_instance:8b22c33d-4455-4666-9777-8899aabbccde-1756738139214][action_type:joinserver] = localhost:25565
+  [executable_action_instance:8b22c33d-4455-4666-9777-8899aabbccde-1756738139214][action_type:joinserver] = grwm.nazlab.tech:25565
   [executable_block:7a11b22c-3344-4555-9666-778899aabbcd-1756737928676][type:generic] = [executables:8b22c33d-4455-4666-9777-8899aabbccde-1756738139214;]
   restartbackgroundanimations = true
   nine_slice_custom_background = false
