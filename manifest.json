@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:28:50.004Z",
+  "generatedAt": "2026-12-28T01:59:00.589Z",
   "totalFiles": 1991,
   "files": [
     {
@@ -10841,8 +10841,8 @@
     {
       "path": "mods/grwm-2.0.0-neoforge.jar",
       "url": "https://raw.githubusercontent.com/grwm-minecraft/grwm-skyblock-client-side/main/mods/grwm-2.0.0-neoforge.jar",
-      "sha256": "b360363d8da701eab724de097001dc36b52425679c64f507f782c1f701168bc6",
-      "size": 259275
+      "sha256": "34b450649c230b469ac3607ead53084fd2b918ee44f11ac4ae698534d7cbb437",
+      "size": 293432
     },
     {
       "path": "mods/guideme-21.1.22.jar",
